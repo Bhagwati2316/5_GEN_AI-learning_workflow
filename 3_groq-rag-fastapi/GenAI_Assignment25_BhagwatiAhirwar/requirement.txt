@@ -1,0 +1,6 @@
+langchain
+python-dotenv 
+ipykernal
+langchain-coummunity 
+streamlit
+langchain-ollama
